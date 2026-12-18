@@ -2,6 +2,7 @@ import { defineConfig } from "vite"
 import react from "@vitejs/plugin-react"
 import path from "path"
 // Chantan Element Editor tagger (dev only) — stamps data-chantan-src on JSX
+// @ts-expect-error untyped Vite plugin from template
 import chantanTagger from "./chantan-tagger.mjs"
 import pkg from "./package.json"
 
